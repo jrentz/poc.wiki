@@ -34,7 +34,7 @@ With the containers built and running, you can now log into the SaltStack Master
 ### Prerequisites
 
 * A starting base OS of Ubuntu 16.04 LTS [ Click [HERE](https://github.com/jrentz/poc/wiki/Installing-Ubuntu-16.04-LTS) for installation instructions ]
-* Docker and Docker-compose [ Click [HERE](https://github.com/jrentz/poc/wiki/Installing-Docker-Docker-Compose-on-Ubuntu-16.04-LTS) for installation instructions ]
+* Docker version 18.09.2 and Docker-compose 1.8.0 [ Click [HERE](https://github.com/jrentz/poc/wiki/Installing-Docker-Docker-Compose-on-Ubuntu-16.04-LTS) for installation instructions ]
 * Git [ Installed by default ]
 * Public internet connection
 
