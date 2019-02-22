@@ -23,7 +23,7 @@ The approach I decided to take to reach this goal was to setup a three server de
 
 The structure of the development environment is as follows:
 
-![Layout](https://raw.githubusercontent.com/jrentz/poc/master/documentation/Layout.png)
+![Layout](https://raw.githubusercontent.com/jrentz/poc/master/images/Layout.png)
 
 The host server will spin-up the three containers using docker-compose.  A private network will be created between the three servers, however, port 80 of one container (The webserver) will be mapped to port 42000 of the Host server.  Port 3306 will be exposed to the internal private network on the other container (The database server).  An environment variable is passed to each container as part of the build so it can be referenced later to identify the role of the container.
 
