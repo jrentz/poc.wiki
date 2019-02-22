@@ -6,6 +6,8 @@ Burn to CD-ROM or mount the ISO to your favorite virtual machine (VMware, virtua
 
 A basic GUI will present itself with several questions such as language, your name, etc.  The install takes only a few minutes.
 
+If you are installing on a bare-metal server and need more detailed instructions, checkout the official tutorial [HERE](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-server-1604#0)
+
 Now you have an Ubuntu server to test from.  There are a few minor changes to make to ensure your server is usable.
 
 Comment out the reference to the CD in the /etc/apt/sources.list file
@@ -22,4 +24,5 @@ $
 ```
 
 You now have an Ubuntu server to test on that you can ssh into and install secure keys for repos as needed.  
-Why not installing Docker next!  Click HERE for instructions.
+
+Why not install Docker next!  Click [HERE](https://github.com/jrentz/poc/wiki/Installing-Docker-Docker-Compose-on-Ubuntu-16.04-LTS) for instructions.
