@@ -1,6 +1,6 @@
 ## Installing Docker and Docker-compose on your Ubuntu 16.04 LTS server
 
-Installation is pretty easy and assumes you have already setup a base Ubuntu 16.04 LTS server.  If you need help setting up a server check out the instructions [HERE](https://github.com/jrentz/poc/wiki).
+Installation is pretty easy and assumes you have already setup a base Ubuntu 16.04 LTS server.  If you need help setting up a server check out the instructions [HERE](https://github.com/jrentz/poc/wiki/Installing-Ubuntu-16.04-LTS).
 
 Open a terminal or ssh into your server and run the following to install Docker and Docker-compose:
 
