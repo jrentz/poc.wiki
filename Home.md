@@ -86,6 +86,15 @@ When the build script is complete, you can point your browser to port 42000 of t
 
 The url would be something like: http://IP_OF_HOST:42000/
 
+### Scripts
+
+Other scripts in the ./scripts directory
+```sh
+~/poc/scripts$ sudo ./stop.sh      [ Stop the servers ]
+~/poc/scripts$ sudo ./login_db.sh  [ Login to the database server ]
+~/poc/scripts$ sudo ./login_web.sh [ Login to the webserver ]
+```
+
 ### Final Notes
 
 This was built in a development environment and as such some configurations are more open than they should be for a production environment.
